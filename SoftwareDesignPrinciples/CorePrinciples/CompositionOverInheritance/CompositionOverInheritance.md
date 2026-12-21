@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # **COI**
 
 *представим такую ситуацию,
@@ -83,7 +83,3 @@ class Character
 ![](https://media.giphy.com/media/D80G19w5FoPuesfoMT/giphy.gif)
 =======
 # CompostionOverInheritance
-
-
-
->>>>>>> f5e469d (f)
