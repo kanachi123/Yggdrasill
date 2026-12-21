@@ -48,7 +48,7 @@ f(x) • g(x) = f(g(x)
 
 ```cpp
 
-class Atack{
+class Attack{
 
     public:
     Atack();
@@ -63,14 +63,20 @@ class Sword : public Atack
 
 class Character 
 {
-    vector<std::unqiue_ptr<Atack>> atack;
+    vector<std::unqiue_ptr<Attack>> attack;
     public:
-    Character(std::unique_ptr<Atack> atack){
-        atack.push_back(std::move(atack))
+    Character(std::unique_ptr<Atack> attack){
+        this->attack.push_back(std::move(attack))
     };
 //можно усложнять,но вы поняли логику
 }
 
 ```
+
+то есть вместо того чтобы наследовать предикат мы дали ее как ссылку,это как если я дам тебе в руки оружие,
+а не сделаю тебя с кобурой
+
+это более масштабируемо ведь теперь можно сделать много персонажей,
+а типы оружия масштабировать 
 
 ![](https://media.giphy.com/media/D80G19w5FoPuesfoMT/giphy.gif)
