@@ -63,10 +63,10 @@ class Sword : public Atack
 
 class Character 
 {
-    vector<unqiue_ptr<Atack>> atack;
+    vector<std::unqiue_ptr<Atack>> atack;
     public:
-    Character(const Atack& atack){
-        this->atack.push_back(std::move(atack))
+    Character(std::unique_ptr<Atack> atack){
+        atack.push_back(std::move(atack))
     };
 //можно усложнять,но вы поняли логику
 }
