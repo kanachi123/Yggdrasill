@@ -65,7 +65,9 @@ class Character
 {
     vector<unqiue_ptr<Atack>> atack;
     public:
-    Character(const Atack& atack):(this->atack.push_back(atack)){};
+    Character(const Atack& atack){
+        this->atack.push_back(std::move(atack))
+    };
 //можно усложнять,но вы поняли логику
 }
 
