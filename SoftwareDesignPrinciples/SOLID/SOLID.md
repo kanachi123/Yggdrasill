@@ -1,6 +1,6 @@
 # ***SOLID***
 
-```SRP,OCP,ISP,ISP,DIP```
+```SRP,OCP,LSP,ISP,DIP```
 
 все кто говорят про **Software Engineering** в первую очередь вспоминают про нее и **GRASP** 
 
