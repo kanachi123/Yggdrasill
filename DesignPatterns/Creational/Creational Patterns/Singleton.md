@@ -33,6 +33,7 @@ Class Logger{
 
 ```
 
+![](https://media.giphy.com/media/pY8jLmZw0ElqvVeRH4.gif)
 
 
 
