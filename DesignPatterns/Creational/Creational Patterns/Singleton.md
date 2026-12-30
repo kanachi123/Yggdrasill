@@ -33,8 +33,7 @@ Class Logger{
 
 ```
 
-![](https://media.giphy.com/media/pY8jLmZw0ElqvVeRH4.gif)
-
+![as](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTFnNTBwNTA3aGhtMDN0ajB6OTB4ajF2NTJjbHF1MnBsbGRsZmJkbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pY8jLmZw0ElqvVeRH4/giphy.gif)  
 
 
 *если хотите по глубже по паттернам,есть сайт рефакторинг гуру и википедия, можете туда зашлянуть,я не стану это глубже обсуждать,здесь объяснение и примеры это и так база,я пишу паттерны чтобы было легче в систем дизайне*
