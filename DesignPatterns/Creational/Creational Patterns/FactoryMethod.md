@@ -8,7 +8,6 @@
 
 ```mermaid
 flowchart TD
-    B{Transport Fabric}
     B --> C{Military factory}
     C --> D[Car witch machine gun]
     C -->E[Tank]
