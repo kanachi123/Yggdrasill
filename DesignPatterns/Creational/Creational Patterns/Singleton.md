@@ -11,15 +11,18 @@
 //singleton logger 
 Class Logger{
 
-    static std::unique_ptr<Logger> log;
-    Logger() = default;
+    static std::unique_ptr<Logger> log;//указатель должен быть статичным и общим,чтобы запретить создание новых
+    Logger() = default;//прятать конструктор,чтобы не сумели напрямую создать объект,инкапсуляция
     public:
+
+    //публичный интерфейс берем статичный указатель на этот класс
     static Logger* getLogger(){
         
+        //если не существует экемпляров ,то есть не ссылается на объект создаем логгер
         if(!log){
             log = std::make_unique<Logger>();
         }
-        return log.get();
+        return log.get();//в unique_ptr get является способом разыменовать указатель,* ввернет ссылку это опасно
 
     }
     
