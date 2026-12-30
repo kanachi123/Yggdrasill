@@ -76,28 +76,26 @@ class CarFabric: public MilitaryFactory{
      Transport* factoryMethod() override{
         return new Car();
      };
-    
 };
+
 class TankFabric:MilitaryFactory {
 
     public:
     Transport* factoryMethod() override{
 
         return new Tank();
-    };
-    
+    };    
 };
 
 
 class AirCraftFabric:MilitaryFactory {
-
     public:
     Transport* factoryMethod() override{
-
         return new AirCraft;
     };
-    
 };
+
+
 
 
 
